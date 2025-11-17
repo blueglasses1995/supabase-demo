@@ -1,0 +1,32 @@
+{
+  "name": "supabase-beginner-tutorial",
+  "version": "1.0.0",
+  "description": "Supabase完全ハンズオン教材 - 初心者から実践まで",
+  "scripts": {
+    "dev": "echo 'Development setup. Choose a step from examples/ to get started.'",
+    "supabase:start": "supabase start",
+    "supabase:stop": "supabase stop",
+    "supabase:status": "supabase status",
+    "supabase:reset": "supabase db reset",
+    "types:generate": "supabase gen types typescript --local > types/database.types.ts"
+  },
+  "keywords": [
+    "supabase",
+    "tutorial",
+    "postgresql",
+    "realtime",
+    "auth",
+    "storage",
+    "edge-functions",
+    "japanese"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.39.0"
+  },
+  "devDependencies": {
+    "supabase": "^1.142.2",
+    "typescript": "^5.3.3"
+  }
+}
